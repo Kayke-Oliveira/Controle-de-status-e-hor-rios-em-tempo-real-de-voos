@@ -205,5 +205,3 @@ if __name__ == "__main__":
 
 # Exportando carga
 exportar_para_excel(df_resultado)
-
-# Enviar por e-mail/whatsapp um relatório/mensagem contendo a planilha ou o pdf da planilha
